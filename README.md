@@ -4,6 +4,9 @@ Deep learning models for predicting viral integration sites (VIS) in the human g
 
 The flagship model, **NT+Enhanced**, is a multimodal architecture that combines a pretrained genomic language model (Nucleotide Transformer v2, 50M parameters) with a multi-resolution convolutional branch, an epigenomic feature encoder, and a supervised contrastive learning objective.
 
+[Figure_2.pdf](https://github.com/user-attachments/files/36694043/Figure_2.pdf)
+
+
 ## Results
 
 Test-set performance on hard-negative (open chromatin) data:
