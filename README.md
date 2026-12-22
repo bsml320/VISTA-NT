@@ -1,4 +1,4 @@
-# VVISTA-NT: Adaptive fusion with Nucleotide Transformer for predicting retroviral integration patterns and characterizing their genomic context
+# VISTA-NT: Adaptive fusion with Nucleotide Transformer for predicting retroviral integration patterns and characterizing their genomic context
 
 Deep learning models for predicting viral integration sites (VIS) in the human genome, covering HIV and HTLV.
 
