@@ -2,7 +2,7 @@
 
 Deep learning models for predicting viral integration sites (VIS) in the human genome, covering HIV and HTLV.
 
-The flagship model, **NT+Enhanced**, is a multimodal architecture that combines a pretrained genomic language model (Nucleotide Transformer v2, 50M parameters) with a multi-resolution convolutional branch, an epigenomic feature encoder, and a supervised contrastive learning objective.
+The flagship model, **VISTA-NT**, is a multimodal architecture that combines a pretrained genomic language model (Nucleotide Transformer v2, 50M parameters) with a multi-resolution convolutional branch, an epigenomic feature encoder, and a supervised contrastive learning objective.
 
 <img width="3091" height="1700" alt="Figure_2" src="https://github.com/user-attachments/assets/269355b8-eeec-4c47-bcbd-75ea9847a226" />
 
